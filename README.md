@@ -21,7 +21,7 @@ Clone o repositório e instale as dependências:
 
 ```bash
 git clone <url-do-repositorio>
-cd teste03
+cd go_notification_api
 go mod download
 ```
 
